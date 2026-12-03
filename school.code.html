@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Example</title>
+    <style>
+        h1{
+    color: rgb(185, 29, 68);
+    font-size: 24px;
+    text-align: center;
+    background-color: lightgray;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+    border: 4px solid #ccc;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+input{
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Sample Form</h1>
+        <form action="/submit" method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="pwd">Password:</label>
+            <input type="password" id="pwd" name="pwd" placeholder="Enter your password" required>
+
+            <label for="birthday">Birth date:</label>
+            <input type="date" id="birthday" name="birthdate">
+
+            <label for="datemin">Enter a date after 2000-01-01:</label>
+            <input type="date" id="datemin" name="datemin" min="2000-01-01">
+
+            <label for="datemax">Enter a date before 1980-01-01:</label>
+            <input type="date" id="datemax" name="datemax" max="1979-12-31">
+
+            <p>Choose your favorite Web language:</p>
+            <fieldset>
+                <input type="radio" id="html" name="fav_language" value="HTML">
+                <label for="html">HTML</label>
+                <input type="radio" id="css" name="fav_language" value="CSS">
+                <label for="css">CSS</label>
+                <input type="radio" id="javascript" name="fav_language" value="JavaScript">
+                <label for="javascript">JavaScript</label>
+                <input type="radio" id="web" name="fav_language" value="Web">
+                <label for="web">Web Development</label>
+                <input type="radio" id="database" name="fav_language" value="Database">
+                <label for="database">Database</label>
+            </fieldset>
+            <br></br>
+            <p>The <strong>input checkbox</strong> defines a checkbox:</p>
+            <fieldset>
+                <input type="checkbox" id="vehicle1" name="vehicle1" value="Bike">
+                <label for="vehicle1"> I have a bike</label><br>
+                <input type="checkbox" id="vehicle2" name="vehicle2" value="Car">
+                <label for="vehicle2"> I have a car</label><br>
+                <input type="checkbox" id="vehicle3" name="vehicle3" value="Boat">
+                <label for="vehicle3"> I have a boat</label><br><br>
+            </fieldset>
+            <br><br>
+            <p>
+                The datalist element specifies a list of pre-defined options for an input element.
+            </p>
+            <input list="browsers" name="browser">
+            <datalist id="browsers">
+                <option value="Edge">
+                <option value="Firefox">
+                <option value="Chrome">
+                <option value="Opera">
+                <option value="Safari">
+            </datalist>
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" cols="50" required></textarea>
+<p>
+                The datalist element specifies a list of pre-defined options for an input element.
+           
+
+            <input type="submit" value="Submit" style="background-color: rgb(90, 182, 44); color: white; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer;">
+        </form>
+    </div>
+</body>
+
+</html>
